@@ -1,4 +1,4 @@
-# Tasks.org cleartext `genericRelease` fork
+# [Tasks.org](https://github.com/tasks/tasks) cleartext `genericRelease` fork
 *NOTE: this and all code is assisted by my pal chetjeepuhtea. It works for me. I have moderate ideas of what's going on, and there will be no guarantee of maintenance*
 
 This bundle gives you the smallest release-only fork I could make for `tasks/tasks`:
@@ -24,7 +24,7 @@ That means:
 
 ## Why this should solve your issue
 
-Tasks issue `#2105` is the Android cleartext policy block that happens when the APK does not opt into cleartext. Your forked `genericRelease` APK will opt in at the app level, so Android should allow HTTP for this app.
+Tasks issue [`#2105`](https://github.com/tasks/tasks/issues/2105) is the Android cleartext policy block that happens when the APK does not opt into cleartext. Your forked `genericRelease` APK will opt in at the app level, so Android should allow HTTP for this app.
 
 ## Build requirements assumed here
 
